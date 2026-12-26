@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest something new or an improvement
+type: Feature
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What you'd like
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What it would help you do, and any workaround you use now.
+    validations:
+      required: true

@@ -1,0 +1,9 @@
+name: General
+description: Ask a question, or discuss an idea or how something works
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What's on your mind?
+    validations:
+      required: true

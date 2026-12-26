@@ -1,0 +1,24 @@
+name: Bug report
+description: Something is broken or gives wrong results
+type: Bug
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Include what you expected and how to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup
+      description: Versions of this project and the app it connects to, how you run it (Docker, Helm, binary), and the relevant config. For Helm, say which chart. **Remove API keys, tokens and passwords first.**
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Issues are public. **Remove API keys, tokens and passwords first.**
+      render: text
